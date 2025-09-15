@@ -1,0 +1,160 @@
+
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  color: #fff;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.navbar {
+  position: sticky; top: 0; 
+  display: flex; justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+.navbar ul {
+  display: flex; list-style: none;
+}
+.navbar ul li {
+  margin: 0 15px;
+}
+.navbar a {
+  color: #fff; text-decoration: none; font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+.navbar a:hover {
+  color: #ffcc70;
+  transform: scale(1.1);
+}
+.logo {
+  font-size: 1.3rem; font-weight: bold;
+}
+
+.hero {
+  height: 80vh; display: flex; align-items: center; justify-content: center;
+  background: url("https://images.unsplash.com/photo-1522202222206-6c0b5c3e47c4?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat;
+}
+.hero-text {
+  text-align: center; color: #fff; background: rgba(0,0,0,0.6); padding: 30px; border-radius: 15px;
+  animation: fadeInUp 1.2s ease-in-out;
+}
+.hero-text h1 span { color: #ffcc70; }
+.btn-primary {
+  display: inline-block; margin-top: 15px; padding: 10px 20px; background: #ff6f61;
+  color: #fff; border-radius: 25px; text-decoration: none; font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+}
+.btn-primary:hover { background: #ff3c2e; transform: scale(1.05); }
+
+
+.card-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px; padding: 40px;
+}
+.card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 20px; text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  backdrop-filter: blur(10px);
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.todo-container {
+  margin: auto; text-align: center; padding: 40px;
+}
+.todo-box input {
+  padding: 10px; border-radius: 20px; border: none; width: 60%;
+}
+.todo-box button {
+  padding: 10px 20px; margin-left: 10px; border: none; border-radius: 20px;
+  background: #ff6f61; color: white; cursor: pointer;
+  transition: 0.3s;
+}
+.todo-box button:hover { background: #ff3c2e; }
+#taskList { list-style: none; margin-top: 20px; }
+#taskList li {
+  background: rgba(255,255,255,0.1);
+  margin: 10px auto; padding: 12px; border-radius: 10px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+#taskList li.completed { text-decoration: line-through; opacity: 0.7; }
+
+.products {
+  text-align: center;
+  padding: 40px;
+}
+
+.filters {
+  margin: 20px 0;
+}
+
+.filters select {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin: 0 10px;
+}
+
+#productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.product-card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;        
+  object-fit: cover;    
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+  color: #fff;
+}
+
+.product-card p {
+  margin: 5px 0;
+  color: #eee;
+}
+
+.product-card .tag {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  border-radius: 20px;
+  background: #ffcc70;
+  color: #000;
+  margin-top: 8px;
+}
